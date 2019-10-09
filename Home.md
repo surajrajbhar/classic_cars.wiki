@@ -1,10 +1,10 @@
 Welcome to the ml wiki!
 
-Install jupyter notebook extension <br>
+**Installing jupyter notebook extension <br>**
 
 pip install jupyter_contrib_nbextensions --user
 
-Create virual enviroment with specific python
+**Creating virual enviroment with specific python run below commands**
 
 sudo apt-get install python3-pip <br>
 sudo pip3 install virtualenv <br>
