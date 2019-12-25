@@ -11,7 +11,7 @@ sudo pip3 install virtualenv <br>
 virtualenv -p /usr/bin/python3.7 venv<br>
 
 
-**installation of mysql and configurations** 
+**installation of mysql and configurations** <br>
 install mysql and use mysql as root without password.
 
 CREATE USER 'user1'@'localhost' IDENTIFIED BY 'password';
