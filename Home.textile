@@ -32,3 +32,7 @@ FIELDS TERMINATED BY ','
 ENCLOSED BY '"'
 LINES TERMINATED BY '\n'
 IGNORE 1 ROWS;
+
+find a given file in current directory
+
+sudo find . -type f -name 'manage.py' | sed -r 's|/[^/]+$||' |sort |uniq
