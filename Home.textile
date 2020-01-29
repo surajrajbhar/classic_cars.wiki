@@ -36,3 +36,15 @@ IGNORE 1 ROWS;
 find a given file in current directory
 
 sudo find . -type f -name 'manage.py' | sed -r 's|/[^/]+$||' |sort |uniq
+
+--------------------------------------------------------------------------
+
+sudo -i -u postgres
+
+psql
+
+\l  -- list all db
+
+\c sales -- change db
+
+\dt --- list all tables
